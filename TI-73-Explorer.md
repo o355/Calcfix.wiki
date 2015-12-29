@@ -13,11 +13,17 @@ Calc Fix can fix these issues on any TI-73:
 * Coord/Grid/Axes/Label/Expr changes
 
 Latest Build Information:
+
 Programs: Calcfix_full.73p, Calcfix_graph.73p, Calcfix_mode.73p
+
 Build versions: N/A
+
 Build Hexes: N/A
+
 Build times: N/A
+
 Build MD5s: N/A
+
 
 
 
