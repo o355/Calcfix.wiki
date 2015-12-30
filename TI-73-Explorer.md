@@ -12,17 +12,21 @@ Calc Fix can fix these issues on any TI-73:
 * Ymin/Ymax/Yscl changes
 * Coord/Grid/Axes/Label/Expr changes
 
+Program guide:
+
+CFX_ALL.73p is the program that fixes all issues it can
+
+CFX_GRPH.73p is the program that fixes all graphing issues
+
+CFX_MODE.73p is the program that fixes all mode settings issues.
+
+CFX_GRCL.73p is the program that will only do a garbage collect.
+
 Latest Build Information:
 
-Programs: Calcfix_full.73p, Calcfix_graph.73p, Calcfix_mode.73p
+Programs: CFX_ALL.73p, CFX_GRPH.73p, CFX_MODE.73p
 
 Build versions: N/A
-
-Build Hexes: N/A
-
-Build times: N/A
-
-Build MD5s: N/A
 
 
 
