@@ -21,5 +21,6 @@ CFX_MODE.8xp is the program that will only fix mode settings issues.
 
 Build information:
 Program(s): CFX_ALL.8xp, CFX_GRPH.8xp, CFX_WIND.8xp, CFX_FRMT.8xp, CFX_GRCL.8xp
+
 Build version(s): 0.9 (CFX_ALL)
 
