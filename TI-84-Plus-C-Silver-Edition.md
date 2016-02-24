@@ -1,6 +1,8 @@
 Please note: This page is not to be confused with the TI-84 Plus CE page. For more detailed information, please see the TI-84 Plus CE page.
 
-Progress: 75% complete (with base code completed, testing and creating the sub-programs are all that's left!)
+Progress: 95%
+
+Latest version: v0.9.2-beta released on 1/3/2016.
 
 Calcfix can help fix these problems:
 * Graph formatting errors (with window/format)
@@ -19,3 +21,4 @@ CFXGRCL.8xp is the program that will only do a garbage collect.
 
 CFXMODE.8xp is the program that will only fix mode settings issues.
 
+Space requirements will be available when v1.0.0 comes out.
