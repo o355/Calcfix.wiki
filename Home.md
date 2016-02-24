@@ -2,4 +2,4 @@ Welcome to the Calcfix wiki.
 
 ***
 
-Check here for progress updates, and more.
+Check here for information on the latest releases for each calculator.
